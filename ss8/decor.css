@@ -1,0 +1,147 @@
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    text-align: center;
+}
+.heading{
+    background-color:#fde68a;
+}
+.title{
+    padding-top: 48px;
+    color: #72320e;
+    font-size: 44px;
+}
+.slogan{
+    font-size: 20px;
+    line-height: 32px;
+    padding-bottom: 40px;
+    color: #72320e;
+}
+.navbar{
+    background-color: #fed7aa;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav{
+    text-decoration: none;
+    color: #72320e;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.5s;
+    border-radius: 10px;
+    margin: 0 15px;
+    padding: 5px 7px;
+}
+.nav:hover{
+    transform: scale(1.1);
+    background-color: #c2410c;
+    color: white;
+    border-radius: 10px;
+    margin: 0 25px;
+}
+.img-container{
+    position: relative;
+}
+.img{
+    width: 100%;
+}
+.tag{
+    padding: 16px 20px;
+    width: 420px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    position: absolute;
+    right: 40px;
+    bottom: 32px;
+}
+.tag-description{
+    color: #72320e;
+    line-height: 25px;
+}
+.tag-title{
+    color: #72320e;
+}
+.main-content{
+    text-align: center;
+    background-color: #fff7ed;
+}
+.doctor-box{
+    display: inline-block;
+    color: #72320e;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    margin-right: 16px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.doctor-box:hover{
+    background-color: #fffbeb;
+    transform: translateY(-5px);
+}
+.doctor{
+    padding-top: 56px;
+    padding-bottom: 28px;
+    color: #72320e;
+}
+.commit{
+    color: #72320e;
+    padding-top: 100px;
+    padding-bottom: 32px;
+}
+.commit-description{
+    line-height: 40px;
+}
+.commit-container{
+    padding-bottom: 60px;
+}
+.footer{
+    text-align: center;
+    background-color: #72320e;
+    color: white;
+    padding: 15px;
+}
+.footer-content{
+    line-height: 24px;
+}
+.tag2{
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: left;
+    border-radius: 10px;
+    padding: 20px;
+    width: 355px;
+    position: absolute;
+    bottom: 32px;
+    left: 40px;
+}
+.content2{
+    text-align: center;
+    background-color: #fff7ed;
+}
+.main{
+    background-color: #fff7ed;
+    text-align: center;
+}
+.doctor-box2{
+    display: inline-block;
+    background-color: white;
+    border-radius: 20px;
+    margin: 40px 28px;
+    padding: 20px;
+    width: 256px;
+    color: #72320e;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.doctor-box2:hover{
+    background-color: #fffbeb;
+    transform: translateY(-10px);
+}
+.exp{
+    line-height: 28px;
+}
